@@ -12,7 +12,7 @@ Variáveis de ambiente:
   MAX_NOVOS     inteiro     — máximo de arquivos novos por execução (padrão 400)
   MAX_PAGINAS   inteiro     — máximo de páginas da listagem a percorrer (padrão 400)
 """
-import json, os, re, subprocess, sys, tempfile, time, unicodedata
+import json, os, re, shutil, subprocess, sys, tempfile, time, unicodedata
 from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin
@@ -35,11 +35,74 @@ MESES = {m: i for i, m in enumerate(
      "agosto", "setembro", "outubro", "novembro", "dezembro"], 1)}
 RE_EDICAO = re.compile(r"(\d{1,5})\s*[ªa]\s*Edi[çc][ãa]o\s+de\s+(\d{1,2})\s+de\s+([A-Za-zÀ-ÿ]+)\s+de\s+(\d{4})", re.I)
 
+CA = True  # caminho do pacote de certificados, se for preciso completar a cadeia
 S = requests.Session()
 S.headers.update({
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
     "Accept-Language": "pt-BR,pt;q=0.9",
 })
+
+
+def preparar_certificados():
+    """
+    O servidor do Diário não envia o certificado intermediário da cadeia HTTPS
+    (navegadores completam sozinhos; Python/curl não). Se a verificação falhar,
+    busca o intermediário pelo endereço indicado no próprio certificado (AIA)
+    e monta um pacote = autoridades confiáveis do certifi + intermediário(s).
+    A verificação continua ativa: a cadeia precisa terminar numa raiz confiável.
+    """
+    try:
+        S.get(BASE + "/", timeout=60)
+        return
+    except requests.exceptions.SSLError:
+        pass
+    except requests.RequestException:
+        return  # outro problema; as tentativas normais tratam
+    import socket, ssl
+    import certifi
+    from cryptography import x509
+    from cryptography.hazmat.primitives.serialization import Encoding
+    from cryptography.hazmat.primitives.serialization.pkcs7 import load_der_pkcs7_certificates
+    from cryptography.x509.oid import AuthorityInformationAccessOID, ExtensionOID
+
+    from urllib.parse import urlsplit
+    u = urlsplit(BASE)
+    host, porta = u.hostname, u.port or 443
+    ctx = ssl.create_default_context()
+    ctx.check_hostname, ctx.verify_mode = False, ssl.CERT_NONE  # só para LER o certificado do site
+    with socket.create_connection((host, porta), timeout=60) as s, ctx.wrap_socket(s, server_hostname=host) as t:
+        cert = x509.load_der_x509_certificate(t.getpeercert(binary_form=True))
+
+    intermediarios = []
+    for _ in range(3):
+        try:
+            aia = cert.extensions.get_extension_for_oid(ExtensionOID.AUTHORITY_INFORMATION_ACCESS).value
+        except x509.ExtensionNotFound:
+            break
+        urls = [d.access_location.value for d in aia if d.access_method == AuthorityInformationAccessOID.CA_ISSUERS]
+        if not urls:
+            break
+        bruto = requests.get(urls[0], timeout=60).content
+        try:
+            cert = x509.load_der_x509_certificate(bruto)
+        except ValueError:
+            try:
+                cert = x509.load_pem_x509_certificate(bruto)
+            except ValueError:
+                cert = load_der_pkcs7_certificates(bruto)[0]
+        if cert.issuer == cert.subject:
+            break  # raiz: nunca é adicionada; precisa já ser confiável
+        intermediarios.append(cert.public_bytes(Encoding.PEM).decode())
+
+    if not intermediarios:
+        print("Aviso: falha de certificado e nenhum intermediário encontrado.", flush=True)
+        return
+    pacote = Path(tempfile.gettempdir()) / "diarios-palmas-ca.pem"
+    pacote.write_text(Path(certifi.where()).read_text() + "\n" + "\n".join(intermediarios))
+    global CA
+    CA = str(pacote)
+    S.get(BASE + "/", timeout=60, verify=CA)  # confirma; se falhar, a exceção aparece no registro
+    print(f"Cadeia de certificados completada com {len(intermediarios)} intermediário(s).", flush=True)
 
 
 def sem_acento(s):
@@ -51,7 +114,7 @@ def baixar(url, tentativas=6, binario=False):
     erro = None
     for i in range(tentativas):
         try:
-            r = S.get(url, timeout=90)
+            r = S.get(url, timeout=90, verify=CA)
             if r.status_code == 200:
                 return r.content if binario else r.text
             erro = f"HTTP {r.status_code}"
@@ -122,17 +185,23 @@ def eh_suplemento(a, href):
 
 
 def extrair_texto(pdf_bytes):
+    """Texto por página: usa pdftotext (poppler) se existir; senão pdfminer.six (Python puro, funciona no Windows)."""
+    limpar = lambda t: re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t]+", " ", t)).strip()
     with tempfile.TemporaryDirectory() as d:
         p = Path(d) / "d.pdf"
         p.write_bytes(pdf_bytes)
-        out = Path(d) / "d.txt"
-        subprocess.run(["pdftotext", "-enc", "UTF-8", str(p), str(out)], check=True, capture_output=True)
-        bruto = out.read_text("utf-8", errors="replace")
-    paginas = bruto.split("\f")
-    if paginas and not paginas[-1].strip():
-        paginas.pop()
-    limpar = lambda t: re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t]+", " ", t)).strip()
-    return [limpar(p) for p in paginas]
+        if shutil.which("pdftotext"):
+            out = Path(d) / "d.txt"
+            subprocess.run(["pdftotext", "-enc", "UTF-8", str(p), str(out)], check=True, capture_output=True)
+            paginas = out.read_text("utf-8", errors="replace").split("\f")
+            if paginas and not paginas[-1].strip():
+                paginas.pop()
+        else:
+            from pdfminer.high_level import extract_pages
+            from pdfminer.layout import LTTextContainer
+            paginas = ["".join(e.get_text() for e in layout if isinstance(e, LTTextContainer))
+                       for layout in extract_pages(str(p))]
+    return [limpar(x) for x in paginas]
 
 
 def salvar_indice():
@@ -154,6 +223,7 @@ def salvar_indice():
 def main():
     EDICOES.mkdir(parents=True, exist_ok=True)
     print(f"Coletando edições desde {DATA_INICIO.isoformat()}", flush=True)
+    preparar_certificados()
 
     # 1) percorre a listagem até passar da data inicial
     pendentes = []
