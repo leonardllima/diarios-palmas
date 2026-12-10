@@ -1,0 +1,8 @@
+name = "diarios-palmas-mcp"
+main = "index.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+# troque pelo seu usuário/repositório do GitHub
+GITHUB_REPO = "SEU-USUARIO/diarios-palmas"
+GITHUB_BRANCH = "main"
