@@ -1,0 +1,1217 @@
+{
+ "atualizado_em": "2026-12-11T13:42:57+00:00",
+ "data_inicio": "2026-03-01",
+ "total": 121,
+ "edicoes": [
+  {
+   "id": "4090",
+   "edicao": 4090,
+   "data": "2026-12-10",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4323/",
+   "total_paginas": 28,
+   "caracteres": 183937,
+   "escaneado": false
+  },
+  {
+   "id": "4089",
+   "edicao": 4089,
+   "data": "2026-12-09",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4322/",
+   "total_paginas": 23,
+   "caracteres": 155555,
+   "escaneado": false
+  },
+  {
+   "id": "4088",
+   "edicao": 4088,
+   "data": "2026-12-08",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4321/",
+   "total_paginas": 32,
+   "caracteres": 268082,
+   "escaneado": false
+  },
+  {
+   "id": "4087",
+   "edicao": 4087,
+   "data": "2026-12-07",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4320/",
+   "total_paginas": 11,
+   "caracteres": 71483,
+   "escaneado": false
+  },
+  {
+   "id": "4086",
+   "edicao": 4086,
+   "data": "2026-12-04",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4319/",
+   "total_paginas": 7,
+   "caracteres": 37711,
+   "escaneado": false
+  },
+  {
+   "id": "4085",
+   "edicao": 4085,
+   "data": "2026-12-03",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4318/",
+   "total_paginas": 19,
+   "caracteres": 113148,
+   "escaneado": false
+  },
+  {
+   "id": "4084",
+   "edicao": 4084,
+   "data": "2026-12-02",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4317/",
+   "total_paginas": 33,
+   "caracteres": 202581,
+   "escaneado": false
+  },
+  {
+   "id": "4083",
+   "edicao": 4083,
+   "data": "2026-12-01",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4316/",
+   "total_paginas": 34,
+   "caracteres": 245149,
+   "escaneado": false
+  },
+  {
+   "id": "4082",
+   "edicao": 4082,
+   "data": "2026-11-30",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4315/",
+   "total_paginas": 15,
+   "caracteres": 95950,
+   "escaneado": false
+  },
+  {
+   "id": "4081",
+   "edicao": 4081,
+   "data": "2026-11-27",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4314/",
+   "total_paginas": 54,
+   "caracteres": 509062,
+   "escaneado": false
+  },
+  {
+   "id": "4080",
+   "edicao": 4080,
+   "data": "2026-11-26",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4313/",
+   "total_paginas": 19,
+   "caracteres": 121918,
+   "escaneado": false
+  },
+  {
+   "id": "4079",
+   "edicao": 4079,
+   "data": "2026-11-25",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4312/",
+   "total_paginas": 21,
+   "caracteres": 126726,
+   "escaneado": false
+  },
+  {
+   "id": "4078",
+   "edicao": 4078,
+   "data": "2026-11-24",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4311/",
+   "total_paginas": 19,
+   "caracteres": 126062,
+   "escaneado": false
+  },
+  {
+   "id": "4077",
+   "edicao": 4077,
+   "data": "2026-11-23",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4310/",
+   "total_paginas": 43,
+   "caracteres": 291045,
+   "escaneado": false
+  },
+  {
+   "id": "4076",
+   "edicao": 4076,
+   "data": "2026-11-19",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4309/",
+   "total_paginas": 30,
+   "caracteres": 164676,
+   "escaneado": false
+  },
+  {
+   "id": "4075",
+   "edicao": 4075,
+   "data": "2026-11-18",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4308/",
+   "total_paginas": 27,
+   "caracteres": 182579,
+   "escaneado": false
+  },
+  {
+   "id": "4074",
+   "edicao": 4074,
+   "data": "2026-11-17",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4307/",
+   "total_paginas": 22,
+   "caracteres": 142195,
+   "escaneado": false
+  },
+  {
+   "id": "4073",
+   "edicao": 4073,
+   "data": "2026-11-16",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4306/",
+   "total_paginas": 15,
+   "caracteres": 94175,
+   "escaneado": false
+  },
+  {
+   "id": "4073-S1",
+   "edicao": 4073,
+   "data": "2026-11-16",
+   "tipo": "Suplemento 1",
+   "url": "https://diariooficial.palmas.to.gov.br/download/suplemento/327/",
+   "total_paginas": 35,
+   "caracteres": 541612,
+   "escaneado": false
+  },
+  {
+   "id": "4072",
+   "edicao": 4072,
+   "data": "2026-11-13",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4305/",
+   "total_paginas": 21,
+   "caracteres": 129910,
+   "escaneado": false
+  },
+  {
+   "id": "4071",
+   "edicao": 4071,
+   "data": "2026-11-12",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4304/",
+   "total_paginas": 26,
+   "caracteres": 185307,
+   "escaneado": false
+  },
+  {
+   "id": "4070",
+   "edicao": 4070,
+   "data": "2026-11-11",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4303/",
+   "total_paginas": 9,
+   "caracteres": 51638,
+   "escaneado": false
+  },
+  {
+   "id": "4069",
+   "edicao": 4069,
+   "data": "2026-11-10",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4302/",
+   "total_paginas": 22,
+   "caracteres": 136492,
+   "escaneado": false
+  },
+  {
+   "id": "4068",
+   "edicao": 4068,
+   "data": "2026-11-09",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4301/",
+   "total_paginas": 25,
+   "caracteres": 162666,
+   "escaneado": false
+  },
+  {
+   "id": "4067",
+   "edicao": 4067,
+   "data": "2026-11-06",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4300/",
+   "total_paginas": 21,
+   "caracteres": 192983,
+   "escaneado": false
+  },
+  {
+   "id": "4066",
+   "edicao": 4066,
+   "data": "2026-11-05",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4299/",
+   "total_paginas": 17,
+   "caracteres": 118949,
+   "escaneado": false
+  },
+  {
+   "id": "4065",
+   "edicao": 4065,
+   "data": "2026-11-04",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4298/",
+   "total_paginas": 24,
+   "caracteres": 157644,
+   "escaneado": false
+  },
+  {
+   "id": "4064",
+   "edicao": 4064,
+   "data": "2026-11-03",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4297/",
+   "total_paginas": 19,
+   "caracteres": 121491,
+   "escaneado": false
+  },
+  {
+   "id": "4063",
+   "edicao": 4063,
+   "data": "2026-10-29",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4296/",
+   "total_paginas": 17,
+   "caracteres": 102346,
+   "escaneado": false
+  },
+  {
+   "id": "4062",
+   "edicao": 4062,
+   "data": "2026-10-28",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4295/",
+   "total_paginas": 33,
+   "caracteres": 227132,
+   "escaneado": false
+  },
+  {
+   "id": "4061",
+   "edicao": 4061,
+   "data": "2026-10-27",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4294/",
+   "total_paginas": 7,
+   "caracteres": 35983,
+   "escaneado": false
+  },
+  {
+   "id": "4060",
+   "edicao": 4060,
+   "data": "2026-10-26",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4293/",
+   "total_paginas": 16,
+   "caracteres": 93023,
+   "escaneado": false
+  },
+  {
+   "id": "4059",
+   "edicao": 4059,
+   "data": "2026-10-23",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4292/",
+   "total_paginas": 9,
+   "caracteres": 54419,
+   "escaneado": false
+  },
+  {
+   "id": "4058",
+   "edicao": 4058,
+   "data": "2026-10-22",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4291/",
+   "total_paginas": 32,
+   "caracteres": 181601,
+   "escaneado": false
+  },
+  {
+   "id": "4057",
+   "edicao": 4057,
+   "data": "2026-10-21",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4290/",
+   "total_paginas": 24,
+   "caracteres": 154308,
+   "escaneado": false
+  },
+  {
+   "id": "4056",
+   "edicao": 4056,
+   "data": "2026-10-20",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4289/",
+   "total_paginas": 19,
+   "caracteres": 156060,
+   "escaneado": false
+  },
+  {
+   "id": "4055",
+   "edicao": 4055,
+   "data": "2026-10-19",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4288/",
+   "total_paginas": 16,
+   "caracteres": 132329,
+   "escaneado": false
+  },
+  {
+   "id": "4054",
+   "edicao": 4054,
+   "data": "2026-10-16",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4287/",
+   "total_paginas": 32,
+   "caracteres": 228514,
+   "escaneado": false
+  },
+  {
+   "id": "4053",
+   "edicao": 4053,
+   "data": "2026-10-15",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4286/",
+   "total_paginas": 18,
+   "caracteres": 111828,
+   "escaneado": false
+  },
+  {
+   "id": "4052",
+   "edicao": 4052,
+   "data": "2026-10-14",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4285/",
+   "total_paginas": 15,
+   "caracteres": 101628,
+   "escaneado": false
+  },
+  {
+   "id": "4051",
+   "edicao": 4051,
+   "data": "2026-10-13",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4284/",
+   "total_paginas": 15,
+   "caracteres": 106467,
+   "escaneado": false
+  },
+  {
+   "id": "4050",
+   "edicao": 4050,
+   "data": "2026-10-08",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4283/",
+   "total_paginas": 27,
+   "caracteres": 188128,
+   "escaneado": false
+  },
+  {
+   "id": "4049",
+   "edicao": 4049,
+   "data": "2026-10-07",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4282/",
+   "total_paginas": 28,
+   "caracteres": 257582,
+   "escaneado": false
+  },
+  {
+   "id": "4048",
+   "edicao": 4048,
+   "data": "2026-10-06",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4281/",
+   "total_paginas": 28,
+   "caracteres": 186682,
+   "escaneado": false
+  },
+  {
+   "id": "4047",
+   "edicao": 4047,
+   "data": "2026-10-05",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4280/",
+   "total_paginas": 17,
+   "caracteres": 127415,
+   "escaneado": false
+  },
+  {
+   "id": "4046",
+   "edicao": 4046,
+   "data": "2026-10-02",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4279/",
+   "total_paginas": 16,
+   "caracteres": 109216,
+   "escaneado": false
+  },
+  {
+   "id": "4045",
+   "edicao": 4045,
+   "data": "2026-10-01",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4278/",
+   "total_paginas": 15,
+   "caracteres": 112826,
+   "escaneado": false
+  },
+  {
+   "id": "4044",
+   "edicao": 4044,
+   "data": "2026-09-30",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4277/",
+   "total_paginas": 23,
+   "caracteres": 162662,
+   "escaneado": false
+  },
+  {
+   "id": "4043",
+   "edicao": 4043,
+   "data": "2026-09-29",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4276/",
+   "total_paginas": 14,
+   "caracteres": 93220,
+   "escaneado": false
+  },
+  {
+   "id": "4042",
+   "edicao": 4042,
+   "data": "2026-09-28",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4275/",
+   "total_paginas": 24,
+   "caracteres": 159766,
+   "escaneado": false
+  },
+  {
+   "id": "4041",
+   "edicao": 4041,
+   "data": "2026-09-25",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4274/",
+   "total_paginas": 17,
+   "caracteres": 112594,
+   "escaneado": false
+  },
+  {
+   "id": "4040",
+   "edicao": 4040,
+   "data": "2026-09-24",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4273/",
+   "total_paginas": 12,
+   "caracteres": 74335,
+   "escaneado": false
+  },
+  {
+   "id": "4039",
+   "edicao": 4039,
+   "data": "2026-09-23",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4272/",
+   "total_paginas": 18,
+   "caracteres": 109383,
+   "escaneado": false
+  },
+  {
+   "id": "4038",
+   "edicao": 4038,
+   "data": "2026-09-22",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4271/",
+   "total_paginas": 22,
+   "caracteres": 148386,
+   "escaneado": false
+  },
+  {
+   "id": "4037",
+   "edicao": 4037,
+   "data": "2026-09-21",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4270/",
+   "total_paginas": 13,
+   "caracteres": 82066,
+   "escaneado": false
+  },
+  {
+   "id": "4036",
+   "edicao": 4036,
+   "data": "2026-09-18",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4269/",
+   "total_paginas": 12,
+   "caracteres": 70855,
+   "escaneado": false
+  },
+  {
+   "id": "4035",
+   "edicao": 4035,
+   "data": "2026-09-17",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4268/",
+   "total_paginas": 10,
+   "caracteres": 62918,
+   "escaneado": false
+  },
+  {
+   "id": "4034",
+   "edicao": 4034,
+   "data": "2026-09-16",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4267/",
+   "total_paginas": 20,
+   "caracteres": 120313,
+   "escaneado": false
+  },
+  {
+   "id": "4033",
+   "edicao": 4033,
+   "data": "2026-09-15",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4266/",
+   "total_paginas": 26,
+   "caracteres": 158077,
+   "escaneado": false
+  },
+  {
+   "id": "4032",
+   "edicao": 4032,
+   "data": "2026-09-14",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4265/",
+   "total_paginas": 22,
+   "caracteres": 146464,
+   "escaneado": false
+  },
+  {
+   "id": "4031",
+   "edicao": 4031,
+   "data": "2026-09-11",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4264/",
+   "total_paginas": 28,
+   "caracteres": 209410,
+   "escaneado": false
+  },
+  {
+   "id": "4030",
+   "edicao": 4030,
+   "data": "2026-09-10",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4263/",
+   "total_paginas": 22,
+   "caracteres": 253890,
+   "escaneado": false
+  },
+  {
+   "id": "4029",
+   "edicao": 4029,
+   "data": "2026-09-09",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4262/",
+   "total_paginas": 31,
+   "caracteres": 228127,
+   "escaneado": false
+  },
+  {
+   "id": "4028",
+   "edicao": 4028,
+   "data": "2026-09-04",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4261/",
+   "total_paginas": 28,
+   "caracteres": 187769,
+   "escaneado": false
+  },
+  {
+   "id": "4027",
+   "edicao": 4027,
+   "data": "2026-09-03",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4260/",
+   "total_paginas": 47,
+   "caracteres": 214145,
+   "escaneado": false
+  },
+  {
+   "id": "4026",
+   "edicao": 4026,
+   "data": "2026-09-02",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4259/",
+   "total_paginas": 37,
+   "caracteres": 238470,
+   "escaneado": false
+  },
+  {
+   "id": "4025",
+   "edicao": 4025,
+   "data": "2026-09-01",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4258/",
+   "total_paginas": 20,
+   "caracteres": 121613,
+   "escaneado": false
+  },
+  {
+   "id": "4024",
+   "edicao": 4024,
+   "data": "2026-08-31",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4257/",
+   "total_paginas": 31,
+   "caracteres": 228786,
+   "escaneado": false
+  },
+  {
+   "id": "4023",
+   "edicao": 4023,
+   "data": "2026-08-28",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4256/",
+   "total_paginas": 27,
+   "caracteres": 186457,
+   "escaneado": false
+  },
+  {
+   "id": "4022",
+   "edicao": 4022,
+   "data": "2026-08-27",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4255/",
+   "total_paginas": 41,
+   "caracteres": 278528,
+   "escaneado": false
+  },
+  {
+   "id": "4021",
+   "edicao": 4021,
+   "data": "2026-08-26",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4254/",
+   "total_paginas": 31,
+   "caracteres": 232800,
+   "escaneado": false
+  },
+  {
+   "id": "4020",
+   "edicao": 4020,
+   "data": "2026-08-25",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4253/",
+   "total_paginas": 26,
+   "caracteres": 180414,
+   "escaneado": false
+  },
+  {
+   "id": "4020-S1",
+   "edicao": 4020,
+   "data": "2026-08-25",
+   "tipo": "Suplemento 1",
+   "url": "https://diariooficial.palmas.to.gov.br/download/suplemento/326/",
+   "total_paginas": 37,
+   "caracteres": 683903,
+   "escaneado": false
+  },
+  {
+   "id": "4019",
+   "edicao": 4019,
+   "data": "2026-08-24",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4252/",
+   "total_paginas": 27,
+   "caracteres": 181237,
+   "escaneado": false
+  },
+  {
+   "id": "4018",
+   "edicao": 4018,
+   "data": "2026-08-21",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4251/",
+   "total_paginas": 14,
+   "caracteres": 78729,
+   "escaneado": false
+  },
+  {
+   "id": "4017",
+   "edicao": 4017,
+   "data": "2026-08-20",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4250/",
+   "total_paginas": 20,
+   "caracteres": 125586,
+   "escaneado": false
+  },
+  {
+   "id": "4016",
+   "edicao": 4016,
+   "data": "2026-08-19",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4249/",
+   "total_paginas": 22,
+   "caracteres": 133793,
+   "escaneado": false
+  },
+  {
+   "id": "4015",
+   "edicao": 4015,
+   "data": "2026-08-18",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4248/",
+   "total_paginas": 25,
+   "caracteres": 167080,
+   "escaneado": false
+  },
+  {
+   "id": "4014",
+   "edicao": 4014,
+   "data": "2026-08-17",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4247/",
+   "total_paginas": 11,
+   "caracteres": 69829,
+   "escaneado": false
+  },
+  {
+   "id": "4013",
+   "edicao": 4013,
+   "data": "2026-08-14",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4246/",
+   "total_paginas": 28,
+   "caracteres": 190370,
+   "escaneado": false
+  },
+  {
+   "id": "4012",
+   "edicao": 4012,
+   "data": "2026-08-13",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4244/",
+   "total_paginas": 21,
+   "caracteres": 142957,
+   "escaneado": false
+  },
+  {
+   "id": "4011",
+   "edicao": 4011,
+   "data": "2026-08-12",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4243/",
+   "total_paginas": 24,
+   "caracteres": 169240,
+   "escaneado": false
+  },
+  {
+   "id": "4010",
+   "edicao": 4010,
+   "data": "2026-08-11",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4242/",
+   "total_paginas": 28,
+   "caracteres": 163851,
+   "escaneado": false
+  },
+  {
+   "id": "4009",
+   "edicao": 4009,
+   "data": "2026-08-10",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4241/",
+   "total_paginas": 22,
+   "caracteres": 157642,
+   "escaneado": false
+  },
+  {
+   "id": "4008",
+   "edicao": 4008,
+   "data": "2026-08-07",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4240/",
+   "total_paginas": 4,
+   "caracteres": 17390,
+   "escaneado": false
+  },
+  {
+   "id": "4008-S1",
+   "edicao": 4008,
+   "data": "2026-08-07",
+   "tipo": "Suplemento 1",
+   "url": "https://diariooficial.palmas.to.gov.br/download/suplemento/325/",
+   "total_paginas": 29,
+   "caracteres": 230330,
+   "escaneado": false
+  },
+  {
+   "id": "4007",
+   "edicao": 4007,
+   "data": "2026-08-06",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4239/",
+   "total_paginas": 34,
+   "caracteres": 218856,
+   "escaneado": false
+  },
+  {
+   "id": "4006",
+   "edicao": 4006,
+   "data": "2026-08-05",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4238/",
+   "total_paginas": 35,
+   "caracteres": 219187,
+   "escaneado": false
+  },
+  {
+   "id": "4005",
+   "edicao": 4005,
+   "data": "2026-08-04",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4237/",
+   "total_paginas": 20,
+   "caracteres": 121200,
+   "escaneado": false
+  },
+  {
+   "id": "4004",
+   "edicao": 4004,
+   "data": "2026-08-03",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4236/",
+   "total_paginas": 14,
+   "caracteres": 99735,
+   "escaneado": false
+  },
+  {
+   "id": "4003",
+   "edicao": 4003,
+   "data": "2026-07-31",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4235/",
+   "total_paginas": 34,
+   "caracteres": 182198,
+   "escaneado": false
+  },
+  {
+   "id": "4002",
+   "edicao": 4002,
+   "data": "2026-07-30",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4233/",
+   "total_paginas": 28,
+   "caracteres": 151554,
+   "escaneado": false
+  },
+  {
+   "id": "4001",
+   "edicao": 4001,
+   "data": "2026-07-29",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4232/",
+   "total_paginas": 23,
+   "caracteres": 151525,
+   "escaneado": false
+  },
+  {
+   "id": "4001-S1",
+   "edicao": 4001,
+   "data": "2026-07-29",
+   "tipo": "Suplemento 1",
+   "url": "https://diariooficial.palmas.to.gov.br/download/suplemento/324/",
+   "total_paginas": 32,
+   "caracteres": 519815,
+   "escaneado": false
+  },
+  {
+   "id": "4000",
+   "edicao": 4000,
+   "data": "2026-07-28",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4231/",
+   "total_paginas": 25,
+   "caracteres": 196367,
+   "escaneado": false
+  },
+  {
+   "id": "3999",
+   "edicao": 3999,
+   "data": "2026-07-27",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4230/",
+   "total_paginas": 15,
+   "caracteres": 88522,
+   "escaneado": false
+  },
+  {
+   "id": "3998",
+   "edicao": 3998,
+   "data": "2026-07-24",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4229/",
+   "total_paginas": 30,
+   "caracteres": 234500,
+   "escaneado": false
+  },
+  {
+   "id": "3997",
+   "edicao": 3997,
+   "data": "2026-07-23",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4228/",
+   "total_paginas": 17,
+   "caracteres": 104122,
+   "escaneado": false
+  },
+  {
+   "id": "3996",
+   "edicao": 3996,
+   "data": "2026-07-22",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4227/",
+   "total_paginas": 34,
+   "caracteres": 232407,
+   "escaneado": false
+  },
+  {
+   "id": "3995",
+   "edicao": 3995,
+   "data": "2026-07-21",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4226/",
+   "total_paginas": 22,
+   "caracteres": 134243,
+   "escaneado": false
+  },
+  {
+   "id": "3994",
+   "edicao": 3994,
+   "data": "2026-07-20",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4225/",
+   "total_paginas": 18,
+   "caracteres": 117541,
+   "escaneado": false
+  },
+  {
+   "id": "3993",
+   "edicao": 3993,
+   "data": "2026-07-17",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4224/",
+   "total_paginas": 21,
+   "caracteres": 140392,
+   "escaneado": false
+  },
+  {
+   "id": "3992",
+   "edicao": 3992,
+   "data": "2026-07-16",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4223/",
+   "total_paginas": 26,
+   "caracteres": 182608,
+   "escaneado": false
+  },
+  {
+   "id": "3991",
+   "edicao": 3991,
+   "data": "2026-07-15",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4222/",
+   "total_paginas": 25,
+   "caracteres": 163134,
+   "escaneado": false
+  },
+  {
+   "id": "3990",
+   "edicao": 3990,
+   "data": "2026-07-14",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4221/",
+   "total_paginas": 20,
+   "caracteres": 130517,
+   "escaneado": false
+  },
+  {
+   "id": "3989",
+   "edicao": 3989,
+   "data": "2026-07-13",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4220/",
+   "total_paginas": 27,
+   "caracteres": 171733,
+   "escaneado": false
+  },
+  {
+   "id": "3988",
+   "edicao": 3988,
+   "data": "2026-07-10",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4219/",
+   "total_paginas": 20,
+   "caracteres": 133016,
+   "escaneado": false
+  },
+  {
+   "id": "3987",
+   "edicao": 3987,
+   "data": "2026-07-09",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4218/",
+   "total_paginas": 25,
+   "caracteres": 156672,
+   "escaneado": false
+  },
+  {
+   "id": "3986",
+   "edicao": 3986,
+   "data": "2026-07-08",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4217/",
+   "total_paginas": 18,
+   "caracteres": 108653,
+   "escaneado": false
+  },
+  {
+   "id": "3985",
+   "edicao": 3985,
+   "data": "2026-07-07",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4216/",
+   "total_paginas": 28,
+   "caracteres": 207664,
+   "escaneado": false
+  },
+  {
+   "id": "3984",
+   "edicao": 3984,
+   "data": "2026-07-06",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4215/",
+   "total_paginas": 34,
+   "caracteres": 244730,
+   "escaneado": false
+  },
+  {
+   "id": "3983",
+   "edicao": 3983,
+   "data": "2026-07-03",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4214/",
+   "total_paginas": 26,
+   "caracteres": 155655,
+   "escaneado": false
+  },
+  {
+   "id": "3982",
+   "edicao": 3982,
+   "data": "2026-07-02",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4213/",
+   "total_paginas": 31,
+   "caracteres": 191938,
+   "escaneado": false
+  },
+  {
+   "id": "3981",
+   "edicao": 3981,
+   "data": "2026-07-01",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4212/",
+   "total_paginas": 23,
+   "caracteres": 147830,
+   "escaneado": false
+  },
+  {
+   "id": "3980",
+   "edicao": 3980,
+   "data": "2026-06-30",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4211/",
+   "total_paginas": 35,
+   "caracteres": 231287,
+   "escaneado": false
+  },
+  {
+   "id": "3979",
+   "edicao": 3979,
+   "data": "2026-06-26",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4210/",
+   "total_paginas": 29,
+   "caracteres": 187437,
+   "escaneado": false
+  },
+  {
+   "id": "3978",
+   "edicao": 3978,
+   "data": "2026-06-25",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4209/",
+   "total_paginas": 40,
+   "caracteres": 272643,
+   "escaneado": false
+  },
+  {
+   "id": "3977",
+   "edicao": 3977,
+   "data": "2026-06-24",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4208/",
+   "total_paginas": 29,
+   "caracteres": 200943,
+   "escaneado": false
+  },
+  {
+   "id": "3976",
+   "edicao": 3976,
+   "data": "2026-06-23",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4207/",
+   "total_paginas": 27,
+   "caracteres": 173599,
+   "escaneado": false
+  },
+  {
+   "id": "3975",
+   "edicao": 3975,
+   "data": "2026-06-22",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4206/",
+   "total_paginas": 13,
+   "caracteres": 83045,
+   "escaneado": false
+  },
+  {
+   "id": "3974",
+   "edicao": 3974,
+   "data": "2026-06-19",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4205/",
+   "total_paginas": 24,
+   "caracteres": 143922,
+   "escaneado": false
+  }
+ ]
+}
