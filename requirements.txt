@@ -1,5 +1,6 @@
 requests==2.32.3
 beautifulsoup4==4.12.3
 pdfminer.six>=20231228
+pypdfium2>=4.30
 cryptography>=42
 certifi

@@ -184,23 +184,70 @@ def eh_suplemento(a, href):
     return bool(titulo and "suplemento" in sem_acento(titulo.get_text(" ", strip=True)))
 
 
+LIMITE_MEMORIA_MB = int(os.environ.get("LIMITE_MEMORIA_MB") or 1200)
+
+
+def _pdfminer_isolado(pdf_path, saida_json):
+    """Roda no processo filho, com limite de memória: se estourar, só o filho morre."""
+    try:
+        import resource
+        lim = LIMITE_MEMORIA_MB * 1024 * 1024
+        resource.setrlimit(resource.RLIMIT_AS, (lim, lim))
+    except Exception:
+        pass  # Windows não tem resource; segue sem limite
+    from pdfminer.high_level import extract_pages
+    from pdfminer.layout import LTTextContainer
+    paginas = []
+    for layout in extract_pages(pdf_path, caching=False):
+        paginas.append("".join(e.get_text() for e in layout if isinstance(e, LTTextContainer)))
+    Path(saida_json).write_text(json.dumps(paginas, ensure_ascii=False), "utf-8")
+
+
+def _pdfium(pdf_path):
+    """Alternativa leve (biblioteca do Chrome): usada se o pdfminer não der conta do arquivo."""
+    import pypdfium2 as pdfium
+    doc = pdfium.PdfDocument(pdf_path)
+    paginas = []
+    try:
+        for i in range(len(doc)):
+            pg = doc[i]
+            tp = pg.get_textpage()
+            paginas.append(tp.get_text_range())
+            tp.close()
+            pg.close()
+    finally:
+        doc.close()
+    return paginas
+
+
 def extrair_texto(pdf_bytes):
-    """Texto por página: usa pdftotext (poppler) se existir; senão pdfminer.six (Python puro, funciona no Windows)."""
-    limpar = lambda t: re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t]+", " ", t)).strip()
+    """
+    Texto por página. Ordem de tentativa:
+    1) pdftotext (poppler), se instalado;
+    2) pdfminer.six num processo separado com limite de memória (melhor ordem de leitura em colunas);
+    3) pdfium, se o pdfminer falhar ou estourar a memória.
+    """
+    limpar = lambda t: re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t]+", " ", t.replace("\r", "\n"))).strip()
     with tempfile.TemporaryDirectory() as d:
         p = Path(d) / "d.pdf"
         p.write_bytes(pdf_bytes)
+        paginas = None
         if shutil.which("pdftotext"):
             out = Path(d) / "d.txt"
-            subprocess.run(["pdftotext", "-enc", "UTF-8", str(p), str(out)], check=True, capture_output=True)
-            paginas = out.read_text("utf-8", errors="replace").split("\f")
-            if paginas and not paginas[-1].strip():
-                paginas.pop()
-        else:
-            from pdfminer.high_level import extract_pages
-            from pdfminer.layout import LTTextContainer
-            paginas = ["".join(e.get_text() for e in layout if isinstance(e, LTTextContainer))
-                       for layout in extract_pages(str(p))]
+            r = subprocess.run(["pdftotext", "-enc", "UTF-8", str(p), str(out)], capture_output=True)
+            if r.returncode == 0:
+                paginas = out.read_text("utf-8", errors="replace").split("\f")
+                if paginas and not paginas[-1].strip():
+                    paginas.pop()
+        if paginas is None:
+            saida = Path(d) / "paginas.json"
+            r = subprocess.run([sys.executable, str(Path(__file__).resolve()), "--extrair", str(p), str(saida)],
+                               capture_output=True, text=True, timeout=900)
+            if r.returncode == 0 and saida.exists():
+                paginas = json.loads(saida.read_text("utf-8"))
+            else:
+                print(f"    (pdfminer não deu conta deste arquivo; usando pdfium)", flush=True)
+                paginas = _pdfium(str(p))
     return [limpar(x) for x in paginas]
 
 
@@ -286,4 +333,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) == 4 and sys.argv[1] == "--extrair":
+        _pdfminer_isolado(sys.argv[2], sys.argv[3])
+    else:
+        main()
