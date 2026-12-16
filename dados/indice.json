@@ -1,8 +1,18 @@
 {
- "atualizado_em": "2026-12-15T12:39:39+00:00",
+ "atualizado_em": "2026-12-16T19:59:27+00:00",
  "data_inicio": "2026-03-01",
- "total": 200,
+ "total": 201,
  "edicoes": [
+  {
+   "id": "4093",
+   "edicao": 4093,
+   "data": "2026-12-15",
+   "tipo": "Edição",
+   "url": "https://diariooficial.palmas.to.gov.br/download/diario/4326/",
+   "total_paginas": 34,
+   "caracteres": 251127,
+   "escaneado": false
+  },
   {
    "id": "4092",
    "edicao": 4092,
